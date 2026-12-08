@@ -134,6 +134,24 @@
   footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 26px; justify-content: space-between; }
   footer a { color: var(--muted); text-decoration: none; margin-right: 18px; }
   footer a:hover { color: var(--gold); }
+
+  /* Compare */
+  .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
+  table.compare { width: 100%; border-collapse: collapse; min-width: 720px; font-size: 15px; }
+  .compare th, .compare td { padding: 13px 16px; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  .compare thead th { border-top: 0; font-size: 16px; }
+  .compare thead th.us { color: var(--gold); }
+  .compare td.us { background: rgba(245,184,61,0.08); color: var(--text); font-weight: 600; }
+  .compare td { color: var(--muted); }
+  .compare th[scope=row] { color: var(--text); font-weight: 600; width: 22%; }
+  .asof { color: var(--muted); font-size: 14px; margin-top: 14px; }
+
+  /* Help */
+  .help { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 760px) { .help { grid-template-columns: 1fr; } }
+  .help a.card { text-decoration: none; color: var(--text); display: block; transition: border-color .15s; }
+  .help a.card:hover { border-color: var(--gold); }
+  .help .go { color: var(--gold); font-weight: 600; margin-top: 10px; display: inline-block; }
 </style>
 </head>
 <body>
@@ -144,6 +162,8 @@
     <nav>
       <a class="hide-sm" href="#features">Features</a>
       <a class="hide-sm" href="#pro">Free and Pro</a>
+      <a class="hide-sm" href="#compare">Compare</a>
+      <a class="hide-sm" href="#help">Help</a>
       <a href="https://apps.apple.com/app/id6830743495">Get the app</a>
     </nav>
   </div>
@@ -289,6 +309,55 @@
     </div>
   </section>
 
+  <section id="compare">
+    <div class="wrap">
+      <h2>How Podsmith compares</h2>
+      <p class="sub">The biggest difference: Podsmith's extras are a one-time purchase. The others charge every year.</p>
+      <div class="tablewrap">
+        <table class="compare">
+          <thead>
+            <tr><th></th><th class="us">Podsmith</th><th>Apple Podcasts</th><th>Overcast</th><th>Pocket Casts</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Cost of the extras</th><td class="us">$9.99 once</td><td>Free (no extras to buy)</td><td>Yearly subscription</td><td>Plus: $39.99 a year</td></tr>
+            <tr><th scope="row">Transcripts</th><td class="us">Yes, from the show, or made on your device with Pro</td><td>Yes, made by Apple</td><td>Yes</td><td>Made transcripts need Plus</td></tr>
+            <tr><th scope="row">Skips ads</th><td class="us">Yes, with Pro: ad chapters and ads you report</td><td>No</td><td>Yes, with Premium (Smart Skip)</td><td>No</td></tr>
+            <tr><th scope="row">Chapters</th><td class="us">Yes, plus made on your device with Pro</td><td>Yes, plus automatic for English shows</td><td>Yes, plus automatic for popular shows with Premium</td><td>Yes</td></tr>
+            <tr><th scope="row">Plays video episodes</th><td class="us">Yes</td><td>Yes</td><td>No</td><td>Yes</td></tr>
+            <tr><th scope="row">Trims long pauses</th><td class="us">Yes, with Pro</td><td>No</td><td>Yes (Smart Speed)</td><td>Yes</td></tr>
+            <tr><th scope="row">Hosts, guests and live shows (Podcasting 2.0)</th><td class="us">Yes</td><td>No</td><td>No</td><td>No</td></tr>
+            <tr><th scope="row">Your own subjects, played in your order</th><td class="us">Yes</td><td>No</td><td>Playlists</td><td>Folders, with Plus</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="asof">Checked December 2026 against each app's App Store page and published features. Apps change often. If something here is out of date, <a href="#help">let me know</a> and I'll fix it.</p>
+    </div>
+  </section>
+
+  <section id="help">
+    <div class="wrap">
+      <h2>Help and feedback</h2>
+      <p class="sub">Questions, ideas or something not working? I read every message.</p>
+      <div class="help">
+        <a class="card" href="https://radiotube.github.io/podcast-player/features.html">
+          <h3>How to use Podsmith</h3>
+          <p>Every feature explained, screen by screen.</p>
+          <span class="go">Read the guide</span>
+        </a>
+        <a class="card" href="https://radiotube.github.io/podcast-player/support.html">
+          <h3>Support</h3>
+          <p>Answers to common questions, restoring Pro, and getting help.</p>
+          <span class="go">Get support</span>
+        </a>
+        <a class="card" id="feedback" href="#help" data-u="ktrotman" data-d="proton.me">
+          <h3>Send feedback</h3>
+          <p>Tell me what you like, what you'd change, or what you'd like next.</p>
+          <span class="go">Email me</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="final">
     <div class="wrap">
       <img class="hero-icon" src="img/icon-512.png" alt="">
@@ -309,11 +378,20 @@
       <a href="https://radiotube.github.io/podcast-player/features.html">Help</a>
       <a href="https://radiotube.github.io/podcast-player/whats-new.html">What's New</a>
       <a href="https://radiotube.github.io/podcast-player/support.html">Support</a>
+      <a href="#help">Feedback</a>
       <a href="https://radiotube.github.io/podcast-player/privacy.html">Privacy</a>
     </div>
     <div>&copy; 2026 Kevin Trotman. Apple, iPhone, iPad, Mac, CarPlay, Siri, iCloud and AirPlay are trademarks of Apple Inc.</div>
   </div>
 </footer>
 
+<script>
+  // The address is put together here so simple spam robots that read the page can't pick it up.
+  (function () {
+    var a = document.getElementById('feedback');
+    var addr = a.dataset.u + '@' + a.dataset.d;
+    a.href = 'mailto:' + addr + '?subject=' + encodeURIComponent('Podsmith feedback');
+  })();
+</script>
 </body>
 </html>
