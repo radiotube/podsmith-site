@@ -148,6 +148,8 @@
   .compare th[scope=row] { color: var(--text); font-weight: 600; width: 22%; }
   .asof { color: var(--muted); font-size: 14px; margin-top: 14px; }
 
+  .compare .tag { display: block; font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+
   /* Help */
   .help { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   @media (max-width: 760px) { .help { grid-template-columns: 1fr; } }
@@ -338,6 +340,36 @@
         </table>
       </div>
       <p class="asof">Checked December 2026 against each app's App Store page and published features. Apps change often. If something here is out of date, <a href="#help">let me know</a> and I'll fix it.</p>
+    </div>
+  </section>
+
+  <section id="pc20">
+    <div class="wrap">
+      <h2>Podcasting 2.0, read in full</h2>
+      <p class="sub">Podcasting 2.0 is a set of open, free tags a show can add to its feed for things like transcripts, chapters and credits. Podsmith reads more of them than the other big apps. <a href="https://radiotube.github.io/podcast-player/podcasting20.html">What is Podcasting 2.0?</a></p>
+      <div class="tablewrap">
+        <table class="compare">
+          <thead>
+            <tr><th>Feed tag</th><th class="us">Podsmith</th><th>Apple Podcasts</th><th>Overcast</th><th>Pocket Casts</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Transcripts<span class="tag">podcast:transcript</span></th><td class="us">Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+            <tr><th scope="row">Chapters<span class="tag">podcast:chapters</span></th><td class="us">Yes</td><td>Yes</td><td>Not listed</td><td>Yes</td></tr>
+            <tr><th scope="row">Hosts and guests<span class="tag">podcast:person</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Not listed</td></tr>
+            <tr><th scope="row">Live shows<span class="tag">podcast:liveItem</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Not listed</td></tr>
+            <tr><th scope="row">Other versions of an episode<span class="tag">podcast:alternateEnclosure</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Yes</td></tr>
+            <tr><th scope="row">Support the show links<span class="tag">podcast:funding</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Yes</td></tr>
+            <tr><th scope="row">Shows the host recommends<span class="tag">podcast:podroll</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Yes</td></tr>
+            <tr><th scope="row">Highlight clips<span class="tag">podcast:soundbite</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Not listed</td></tr>
+            <tr><th scope="row">Release schedule<span class="tag">podcast:updateFrequency</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Not listed</td></tr>
+            <tr><th scope="row">Trailers<span class="tag">podcast:trailer</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Not listed</td></tr>
+            <tr><th scope="row">Place<span class="tag">podcast:location</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Not listed</td></tr>
+            <tr><th scope="row">Season and episode numbers<span class="tag">podcast:season, podcast:episode</span></th><td class="us">Yes</td><td>Not listed</td><td>Not listed</td><td>Not listed</td></tr>
+            <tr><th scope="row">Instant new-episode alerts<span class="tag">Podping</span></th><td class="us">No</td><td>Not listed</td><td>Not listed</td><td>Yes</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="asof">"Not listed" means the app isn't listed as supporting that tag in <a href="https://podcastindex.org/apps">Podcast Index's list of apps</a>, checked December 2026. Overcast's transcripts are from its April 2026 update. A show only gets these features if it puts the tags in its feed.</p>
     </div>
   </section>
 
