@@ -30,7 +30,7 @@
 <p class="date">Everything the Podsmith podcast player does on iPhone and iPad</p>
 
 <div class="box">
-<p><strong>Current version:</strong> 2.15 (build 76). Podsmith is on the App Store, and this page is updated with each new version. See <a href="whats-new.html">what's new in each version</a>.</p>
+<p><strong>Current version:</strong> 2.15 (build 77). Podsmith is on the App Store, and this page is updated with each new version. See <a href="whats-new.html">what's new in each version</a>.</p>
 <p><strong>Free or Pro:</strong> most of Podsmith is free. Pro is a one-time upgrade of $9.99 that unlocks the features marked Pro below. There's no subscription, and one purchase covers every iPhone and iPad signed in to the same Apple Account.</p>
 </div>
 
@@ -138,6 +138,7 @@
 
 <h2 id="feed">Add a show by its feed address</h2>
 <p>Paste a show's feed address into search. It starts with http or https, and feed:// and podcast:// addresses work too. Podsmith finds that show directly, even when it isn't in a directory. To also offer a Submit to Podcast Index button for shows the index doesn't have, turn on Offer Submit to Podcast Index in Settings, under Podcast Index. That needs a Podcast Index key with write permission.</p>
+<p>A link that starts with podsmith://subscribe/ followed by a show's feed address, such as podsmith://subscribe/www.arnewsline.org/?format=rss, opens Podsmith on that show with a Follow button. The feed address can also be given as podsmith://subscribe?url= followed by the address with its special characters encoded. Show makers can put such a link on their website.</p>
 <p>Before adding a show, Podsmith reads its feed to check that it really is a podcast feed and isn't unreasonably large. Feeds are read over a secure https connection whenever the show's server offers one, and over plain http only when it doesn't. Podsmith only follows web addresses found in a feed, so a feed can't point it at files on your iPhone or at other apps.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
