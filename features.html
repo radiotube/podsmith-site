@@ -30,14 +30,14 @@
 <p class="date">Everything the Podsmith podcast player does on iPhone and iPad</p>
 
 <div class="box">
-<p><strong>Current version:</strong> 2.14.1 (build 66). Podsmith is on the App Store, and this page is updated with each new version. See <a href="whats-new.html">what's new in each version</a>.</p>
-<p><strong>Free or Pro:</strong> most of Podsmith is free. Pro is a one-time upgrade of $9.99 that unlocks the features marked Pro below. There's no subscription, and one purchase covers every iPhone and iPad signed in to the same Apple Account.</p>
+<p><strong>Current version:</strong> 2.16 (build 80). Podsmith is on the App Store, and this page is updated with each new version. See <a href="whats-new.html">what's new in each version</a>.</p>
+<p><strong>Free or Pro:</strong> most of Podsmith is free. Pro is a one-time upgrade ($9.99 in the US; the App Store shows the price where you live) that unlocks the features marked Pro below. There's no subscription, and one purchase covers every iPhone and iPad signed in to the same Apple Account.</p>
 </div>
 
 <div class="box" id="needs">
 <p><strong>What you need:</strong> an iPhone or iPad with iOS 17 or iPadOS 17 or later, or a Mac with Apple silicon (M1 or later). A few features need more:</p>
 <ul>
-<li><strong>Making transcripts on your device</strong> (Pro): iOS 26 or iPadOS 26, the episode downloaded to the device, and a show in English.</li>
+<li><strong>Making transcripts on your device</strong> (Pro): iOS 26 or iPadOS 26, the episode downloaded to the device, and a show in a language Apple's speech recognition knows (English, Spanish, French, German, Italian, Portuguese, Chinese, Japanese, Korean, Hindi and others).</li>
 <li><strong>Summaries, automatic chapters, and ad finding with Apple Intelligence:</strong> iOS 26 or iPadOS 26 on a device with Apple Intelligence turned on (iPhone 15 Pro or newer, or an iPad or Mac with an M1 chip or newer; Apple's site lists every model).</li>
 <li><strong>Control Center buttons:</strong> iOS 18 or iPadOS 18 or later.</li>
 <li><strong>Sync between devices:</strong> each device signed in to the same Apple Account with iCloud on.</li>
@@ -54,10 +54,12 @@
 <tr><td><a href="#search">Search for shows</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#markers">2.0 and Video markers in search</a></td><td class="c">Yes</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#feed">Add a show by its feed address</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
+<tr><td><a href="#switch">Coming from another app</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span>, Overcast playlists: <span class="tag pro">Pro</span></td></tr>
 <tr><td><a href="#subjects">Subjects</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#favorites">Favorites</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#newshows">Find new shows for a subject</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#foryou">Shows for you</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
+<tr><td><a href="#popular">Popular in podcasting</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#quiet">Quiet shows</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 
 <tr class="group"><td colspan="3">Episodes</td></tr>
@@ -90,6 +92,7 @@
 <tr><td><a href="#ahead">Make transcripts ahead</a></td><td class="c">No</td><td class="c"><span class="tag pro">Pro</span></td></tr>
 <tr><td><a href="#share">Share a transcript</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#txsearch">Search transcripts</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
+<tr><td><a href="#txfind">Find in a transcript</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#bookmarks">Bookmarks</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#clips">Share a clip</a></td><td class="c">No</td><td class="c"><span class="tag">Free</span></td></tr>
 <tr><td><a href="#summary">Summaries and automatic chapters</a></td><td class="c">No</td><td class="c"><span class="tag pro">Pro</span></td></tr>
@@ -128,8 +131,14 @@
 <p>Search results that use Podcasting 2.0 get a 2.0 marker with a few of their extras listed, and video shows get a Video marker. Use the buttons above the results to see only 2.0 shows or only video shows.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
+<h2 id="switch">Coming from another app</h2>
+<p>Free for everyone. On the Shows screen (while you follow fewer than 10 shows), or in Settings, tap Coming from another app? It shows how to save your shows as an OPML file from Overcast, Pocket Casts, Castro and other apps. Then tap Choose the OPML file, and Podsmith follows every show in it. Shows you already follow are skipped. Other apps' files carry only the shows, so where you were and what you've heard stay there. Apple Podcasts and Spotify can't save your shows as a file, so search for your shows or look through Popular in podcasting instead.</p>
+<p>From Overcast, the full export brings more: sign in at overcast.fm, open your account page and download the OPML export that includes episodes. Podsmith then also marks the episodes you've heard as played and brings over where you stopped, for each show's recent episodes, unless Podsmith already has its own mark or spot for an episode. Shows you no longer follow in Overcast are left out. With Pro, your Overcast playlists also become subjects, adding to any subjects a show already has, and the shows a playlist puts first become favorites, after the ones you have. Nothing is removed. It takes a few seconds to a minute, depending on how many shows you have.</p>
+<p class="top"><a href="#top">Back to top</a></p>
+
 <h2 id="feed">Add a show by its feed address</h2>
 <p>Paste a show's feed address into search. It starts with http or https, and feed:// and podcast:// addresses work too. Podsmith finds that show directly, even when it isn't in a directory. To also offer a Submit to Podcast Index button for shows the index doesn't have, turn on Offer Submit to Podcast Index in Settings, under Podcast Index. That needs a Podcast Index key with write permission.</p>
+<p>A link that starts with podsmith://subscribe/ followed by a show's feed address, such as podsmith://subscribe/www.arnewsline.org/?format=rss, opens Podsmith on that show with a Follow button. The feed address can also be given as podsmith://subscribe?url= followed by the address with its special characters encoded. Show makers can put such a link on their website.</p>
 <p>Before adding a show, Podsmith reads its feed to check that it really is a podcast feed and isn't unreasonably large. Feeds are read over a secure https connection whenever the show's server offers one, and over plain http only when it doesn't. Podsmith only follows web addresses found in a feed, so a feed can't point it at files on your iPhone or at other apps.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
@@ -148,6 +157,10 @@
 
 <h2 id="foryou">Shows for you</h2>
 <p>Free for everyone. On the Shows screen with All picked, tap Shows for you. Podsmith works out suggestions on your device from the shows you hear most: the shows they recommend, other shows with the hosts and guests you hear (with a Podcast Index key), and shows like the ones in your busiest subjects. Each one says why it was picked. Follow adds a show, and the x hides it for good, on every device. Your listening stays on your devices; only show addresses, people's names and subject words are sent, to look the shows up.</p>
+<p class="top"><a href="#top">Back to top</a></p>
+
+<h2 id="popular">Popular in podcasting</h2>
+<p>Free for everyone. On the Shows screen, tap Popular in podcasting to see Apple's top shows for your country, in chart order. Pick a category, such as News or History, to narrow the list. Tap a show's title to read its description, tap Follow to add it to All, or tap the x to hide it from these lists. Shows you already follow are left out. If you've added a Podcast Index key in Settings, you can switch between Apple's chart and the shows trending on Podcast Index this week, in your language. Only the category is sent to look the list up.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="quiet">Quiet shows</h2>
@@ -190,7 +203,7 @@
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="next">Play the next one</h2>
-<p>With Play the next one when an episode ends turned on in Settings, the next episode starts by itself. It comes from the top of the subject you started in, or else the same show. Before it picks, Podsmith checks the subject's favorite shows for episodes published since, so a new episode of your top favorite plays next. Podsmith remembers that subject when you close the app, so after you open it again the next episode still comes from the same subject. The Shows screen also opens on the subject you were last looking at. If you go on with the episode on another of your devices, it plays on in the same subject there too. Both devices need build 44 or later for that. Pause on the first one, give iCloud a few seconds, then open Podsmith on the other.</p>
+<p>With Play the next one when an episode ends turned on in Settings, the next episode starts by itself. It comes from the top of the subject you started in, or the top of Up next if you started there (in the car, by Siri or from a widget), or else the same show. If the car or Siri started Podsmith in the background, it first reads in the subject's episode lists, so there's always a next one to find. Before it picks, Podsmith also checks the subject's favorite shows for episodes published since, so a new episode of your top favorite plays next. Podsmith remembers that subject when you close the app, so after you open it again the next episode still comes from the same subject. The Shows screen also opens on the subject you were last looking at. If you go on with the episode on another of your devices, it plays on in the same subject there too. Both devices need build 44 or later for that. Pause on the first one, give iCloud a few seconds, then open Podsmith on the other.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="sleep">Sleep timer</h2>
@@ -202,11 +215,11 @@
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="carplay">Podsmith on the car screen</h2>
-<p>With CarPlay, Podsmith has its own screen in the car, free for everyone. Four tabs sit across the top. Up next lists the newest unheard episode of each favorite. Subjects opens a subject. Its episodes you haven't heard come first, in the order you arranged on your iPhone, and its shows follow. Play one and the next one down plays after it, when Play the next one when an episode ends is turned on in Settings. Live lists shows that are live right now. Downloads lists the unheard episodes on your iPhone, newest download first, handy with no signal. Tap an episode to play it. The car's Now Playing screen has the skips, and a speed button that steps up through .8, .9, 1, 1.1, 1.2, 1.25, 1.5, 1.75 and 2, then starts again.</p>
+<p>With CarPlay, Podsmith has its own screen in the car, free for everyone. Four tabs sit across the top. When you connect, Podsmith opens on the subject you were listening to on your iPhone, so you carry on where you were. Up next lists the newest unheard episode of each favorite; play one and the rest of Up next follows. Subjects opens a subject. Its episodes you haven't heard come first, in the order you arranged on your iPhone, and its shows follow. Play one and the next one down plays after it, when Play the next one when an episode ends is turned on in Settings. Live lists shows that are live right now. Downloads lists the unheard episodes on your iPhone, newest download first, handy with no signal. Tap an episode to play it. The car's Now Playing screen has the skips, and a speed button that steps up through .8, .9, 1, 1.1, 1.2, 1.25, 1.5, 1.75 and 2, then starts again. If the sound stops because the connection changed, such as driving away from home wifi, Podsmith loads the episode again from the same spot after 10 seconds. If it still can't after three tries, it pauses and tells you, instead of looking like it's playing.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="siri">Siri and Shortcuts</h2>
-<p>Ask Siri to run Podsmith hands free, free for everyone. Say "Play Podsmith" to carry on where you left off, or to start the top of Up next. Say "Play News in Podsmith", using one of your subject names, to play that subject in the order you arranged, carrying on to the next episode. A show's name works too: "Play The Changelog in Podsmith" plays its newest episode you haven't heard. The first time, Podsmith asks if it can use Siri, so Siri can learn your subject and show names. You can also say "Play Up next in Podsmith", "Pause Podsmith", "Skip ahead in Podsmith", "Go back in Podsmith", "Next chapter in Podsmith", "Skip this ad in Podsmith" (when Podsmith has found a likely ad, Pro) and "What's playing in Podsmith". Podsmith doesn't have to be open, and Siri works through CarPlay too. The same actions are in the Shortcuts app under Podsmith, where you can add them to your own shortcuts, the Action button or the Home Screen.</p>
+<p>Ask Siri to run Podsmith hands free, free for everyone. Say "Play Podsmith" to carry on where you left off, or to start the top of Up next. Say "Play News in Podsmith", using one of your subject names, to play that subject in the order you arranged, carrying on to the next episode. A show's name works too: "Play The Changelog in Podsmith" plays its newest episode you haven't heard. The first time, Podsmith asks if it can use Siri, so Siri can learn your subject and show names. You can also say "Play Up next in Podsmith" (it carries on down Up next), "Pause Podsmith", "Skip ahead in Podsmith", "Go back in Podsmith", "Next chapter in Podsmith", "Skip this ad in Podsmith" (when Podsmith has found a likely ad, Pro) and "What's playing in Podsmith". Podsmith doesn't have to be open, and Siri works through CarPlay too. The same actions are in the Shortcuts app under Podsmith, where you can add them to your own shortcuts, the Action button or the Home Screen.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="widgets">Widgets and Control Center</h2>
@@ -232,7 +245,7 @@
 
 <h2 id="reportad">Report ad and ad phrases</h2>
 <p>When Podsmith misses an ad, tap Report ad in the player, or hold a transcript line and tap Report ad from here. Check the lines, tap Next, and pick the phrases to learn, such as the sponsor's name, web address or offer code. Choose This show or All my shows. From then on Podsmith offers to skip where it finds those phrases, or nearly the same words again. The episode needs a transcript.</p>
-<p>Likely ads also show in the player's chapter list, where you can skip one or tap Wrong?. The thumbs down next to Skip ad does the same. Not an ad stops offering that passage in that show, and Fix start and end corrects where an ad begins and ends.</p>
+<p>Likely ads also show in the player's list, where you can skip one or tap Wrong?. When an episode has both chapters and likely ads, the list has two tabs, Chapters and Likely ads, and Podsmith remembers the one you used last. The thumbs down next to Skip ad does the same. Not an ad stops offering that passage in that show, and Fix start and end corrects where an ad begins and ends.</p>
 <p>To skip ads you reported without being asked, turn on Skip ads I reported without asking in Settings, under How ads are found, and phrases. A Go back button shows after each one.</p>
 <p>In Settings, How ads are found, and phrases lists the phrases for every show and turns the built-in wording on or off. In a show's settings, Ad phrases for this show lists its own. Add your own, turn one off, copy one to all shows, or swipe to delete. Phrases and reports stay in your own iCloud, go into backup files, and nobody else sees them.</p>
 <p>Each report and Not an ad is also kept on that device for 90 days with the transcript lines around it. These copies aren't synced or sent anywhere.</p>
@@ -254,7 +267,7 @@
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="make">Make a transcript on your device</h2>
-<p>For an episode without one, tap Make a transcript. Podsmith uses Apple's speech recognition on your device, so nothing is sent out to be transcribed. This needs Pro, iOS 26 or iPadOS 26, and the episode downloaded to the device, and it works for shows in English. Transcripts are kept in your iCloud for your other devices, and deleted 14 days after you finish the episode unless you tap Hear again.</p>
+<p>For an episode without one, tap Make a transcript. Podsmith uses Apple's speech recognition on your device, so nothing is sent out to be transcribed. This needs Pro, iOS 26 or iPadOS 26, and the episode downloaded to the device. The transcript is made in the language the show's feed gives, in a language Apple's speech recognition knows: English, Spanish, French, German, Italian, Portuguese, Chinese, Japanese, Korean, Hindi and several other languages of India. The first transcript in a new language downloads Apple's speech model for it. Transcripts are kept in your iCloud for your other devices, and deleted 14 days after you finish the episode unless you tap Hear again.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="ahead">Make transcripts ahead</h2>
@@ -267,6 +280,10 @@
 
 <h2 id="txsearch">Search transcripts</h2>
 <p>On the Shows screen, tap the magnifying glass and type words said in an episode. Podsmith searches every transcript on your device and lists each match with its show and time. Tap one to play from that spot. Capitals and accents don't matter. A show's own transcript can be searched once you've opened it, and transcripts deleted 14 days after you finish an episode are no longer searched.</p>
+<p class="top"><a href="#top">Back to top</a></p>
+
+<h2 id="txfind">Find in a transcript</h2>
+<p>Free for everyone. With an episode's transcript open, type a word or two in the search bar at the top. Every line that has all the words is marked, with the words highlighted, and it shows how many lines matched. The arrows at the bottom step to the next or previous match, and tapping a line plays from there. Capitals and accents don't matter. While you're finding, the transcript stops following the speech; clear the search to go back to following along.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="bookmarks">Bookmarks</h2>
@@ -312,7 +329,8 @@
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="support">Support this show</h2>
-<p>When a show links to its own page for donations or memberships, the show's page shows that link. Podsmith doesn't take or send payments itself.</p>
+<p>Tap the heart button to give to a show you enjoy. It's on the show's page and, while an episode plays, in the player. It opens the show's own page for donations or memberships, so your money goes straight to the podcaster. Podsmith takes nothing, doesn't take or send payments itself, and doesn't see what you give.</p>
+<p>Podsmith uses the support link the show puts in its feed (the Podcasting 2.0 funding tag). Most shows don't have one yet, so Podsmith also looks in the show's description and its newest episode notes for links to Patreon, Buy Me a Coffee, Ko-fi, PayPal, Supercast and similar sites. A link in episode notes counts only when it's in at least two of them, so a guest's page mentioned once isn't taken for the show's.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
 <h2 id="versions">Other versions</h2>
@@ -358,7 +376,7 @@
 <p>Tap Stats on the home screen to see how much you listened and how much time ad skip, pause trimming and skips saved you, for the last week, the last 30 days, the last year or all time.</p>
 <p class="top"><a href="#top">Back to top</a></p>
 
-<p><a href="support.html">Help and support</a> · <a href="podcasting20.html">What is Podcasting 2.0?</a> · <a href="privacy.html">Privacy policy</a></p>
+<p><a href="support.html">Help and support</a> · <a href="mailto:feedback@podsmith.info?subject=Podsmith%20feedback">Send feedback</a> · <a href="https://podsmith.info">Podsmith website</a> · <a href="podcasting20.html">What is Podcasting 2.0?</a> · <a href="privacy.html">Privacy policy</a></p>
 </main>
 
 <footer>
