@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Podsmith: Podcast Player for iPhone and iPad</title>
-<meta name="description" content="Podsmith is a podcast player for iPhone and iPad made for people who listen to talk shows. Transcripts, chapters, ad skip, and your shows on all your devices. Free, with a one-time $9.99 Pro.">
+<meta name="description" content="Podsmith is a podcast player for iPhone and iPad made for people who listen to talk shows. Transcripts, chapters, ad skip, and your shows on all your devices. Free, with a one-time Pro upgrade.">
 <meta property="og:title" content="Podsmith: Podcast Player">
-<meta property="og:description" content="Transcripts, chapters and ad skip for iPhone and iPad. Free, with a one-time $9.99 Pro. No subscription.">
+<meta property="og:description" content="Transcripts, chapters and ad skip for iPhone and iPad. Free, with a one-time Pro upgrade. No subscription.">
 <meta property="og:image" content="https://podsmith.info/img/icon-512.png">
 <meta property="og:url" content="https://podsmith.info/">
 <meta name="apple-itunes-app" content="app-id=6830743495">
@@ -138,7 +138,7 @@
   footer a { color: var(--muted); text-decoration: none; margin-right: 18px; }
   footer a:hover { color: var(--gold); }
 
-  .soon { font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--deep); background: var(--gold); border-radius: 999px; padding: 3px 8px; vertical-align: middle; margin-left: 6px; }
+  .soon { white-space: nowrap; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--deep); background: var(--gold); border-radius: 999px; padding: 3px 8px; vertical-align: middle; margin-left: 6px; }
 
   /* Compare */
   .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--card); }
@@ -187,7 +187,7 @@
           <a class="badge" href="https://apps.apple.com/app/id6830743495" aria-label="Download Podsmith on the App Store">
             <span class="store"><small>Download on the</small>App Store</span>
           </a>
-          <span class="price-note">Free to download. Pro is <strong>$9.99 once</strong>. No subscription.</span>
+          <span class="price-note">Free to download. Pro is <strong>$9.99 once</strong> in the US. No subscription.</span>
         </div>
       </div>
       <div class="phones" aria-hidden="true">
@@ -205,7 +205,7 @@
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg></div>
           <h3>Read along</h3>
-          <p>Shows that publish transcripts appear as the episode plays. Tap a line to jump there, find a word in the one you're reading or search every transcript, and bookmark a moment.</p>
+          <p>Shows that publish transcripts appear as the episode plays. Tap a line to jump there, find any word in the episode or in every transcript you have, and bookmark a moment.</p>
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 4l14 8-14 8z"/><path d="M19 4v16"/></svg></div>
@@ -215,7 +215,7 @@
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h4v14H4zM10 5h4v14h-4zM16 5h4v14h-4z"/></svg></div>
           <h3>Chapters</h3>
-          <p>Jump straight to the story you want. Podsmith shows a show's own chapters, with art and links when they have them.</p>
+          <p>Jump straight to the story you want. Podsmith shows a show's own chapters, with art and links when they have them. Likely ads get their own tab, so they don't crowd the chapters.</p>
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="12" height="16" rx="2"/><rect x="13" y="8" width="8" height="12" rx="2"/></svg></div>
@@ -239,7 +239,7 @@
         </div>
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
-          <h3>What's popular <span class="soon">Coming soon</span></h3>
+          <h3>What's popular</h3>
           <p>See the most popular podcasts right now, by category, with a description of each. Follow one with a single tap.</p>
         </div>
         <div class="card">
@@ -252,6 +252,31 @@
           <h3>Hands free</h3>
           <p>Say "Play News in Podsmith." It works in the car, on the Lock Screen, with widgets and from Control Center.</p>
         </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12h12M12 6l6 6-6 6"/><path d="M20 4v16"/></svg></div>
+          <h3>Moving from Overcast is easy</h3>
+          <p>Bring your shows, the episodes you've played and where you left off. With Pro, your Overcast playlists become subjects.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div>
+          <h3>Support the shows you love</h3>
+          <p>A heart button in the player opens the show's own Patreon, Ko-fi, PayPal or membership page. Your money goes straight to the podcaster.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 14l2 2 3-4"/></svg></div>
+          <h3>Transcripts that match what you hear</h3>
+          <p>Some shows put different ads into each copy of an episode. With Pro on iOS 26, Podsmith remakes the transcript from your copy, so the words line up.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 16l1.5-5h11L19 16"/><rect x="3" y="16" width="18" height="4" rx="1"/><circle cx="7" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg></div>
+          <h3>At home in the car</h3>
+          <p>Podsmith opens on the subject you were playing and goes on to the next episode by itself.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/></svg></div>
+          <h3>Smarter ad finding <span class="soon">In the works</span></h3>
+          <p>Podsmith is learning to spot ads that shows don't mark, by how ads are worded and where they start and stop. It all happens on your device.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -259,7 +284,7 @@
   <section id="pro" class="band">
     <div class="wrap">
       <h2>Free to use. Pro if you want more.</h2>
-      <p class="sub">Most of Podsmith is free. Pro is one $9.99 purchase that works on every iPhone and iPad signed in to your Apple Account. No subscription, ever.</p>
+      <p class="sub">Most of Podsmith is free. Pro is one purchase that works on every iPhone and iPad signed in to your Apple Account. No subscription, ever.</p>
       <div class="plans">
         <div class="plan">
           <h3>Free</h3>
@@ -277,9 +302,9 @@
         <div class="plan pro">
           <h3>Podsmith Pro</h3>
           <div class="price">$9.99</div>
-          <p class="terms">One time, for all your devices</p>
+          <p class="terms">One time, for all your devices. Price in the US; the App Store shows yours.</p>
           <ul>
-            <li>Skip ads automatically</li>
+            <li>Skip ads a show marks in its chapters</li>
             <li>Make a transcript of any episode on your device</li>
             <li>Trim long pauses, and skip intros and outros</li>
             <li>Voice Boost and a 3-band equalizer</li>
@@ -332,13 +357,15 @@
           </thead>
           <tbody>
             <tr><th scope="row">Cost of the extras</th><td class="us">$9.99 once</td><td>Free (no extras to buy)</td><td>Yearly subscription</td><td>Plus: $39.99 a year</td></tr>
-            <tr><th scope="row">Transcripts</th><td class="us">Yes, from the show, or made on your device with Pro</td><td>Yes, made by Apple</td><td>Yes</td><td>Made transcripts need Plus</td></tr>
+            <tr><th scope="row">Transcripts</th><td class="us">Yes, from the show, or made on your device with Pro</td><td>Yes, made by Apple</td><td>From the show only</td><td>Made transcripts need Plus</td></tr>
             <tr><th scope="row">Skips ads</th><td class="us">Yes, with Pro: ad chapters and ads you report</td><td>No</td><td>Yes, with Premium (Smart Skip)</td><td>No</td></tr>
             <tr><th scope="row">Chapters</th><td class="us">Yes, plus made on your device with Pro</td><td>Yes, plus automatic for English shows</td><td>Yes, plus automatic for popular shows with Premium</td><td>Yes</td></tr>
             <tr><th scope="row">Plays video episodes</th><td class="us">Yes</td><td>Yes</td><td>No</td><td>Yes</td></tr>
             <tr><th scope="row">Trims long pauses</th><td class="us">Yes, with Pro</td><td>No</td><td>Yes (Smart Speed)</td><td>Yes</td></tr>
             <tr><th scope="row">Hosts, guests and live shows (Podcasting 2.0)</th><td class="us">Yes</td><td>No</td><td>No</td><td>No</td></tr>
             <tr><th scope="row">Your own subjects, played in your order</th><td class="us">Yes</td><td>No</td><td>Playlists</td><td>Folders, with Plus</td></tr>
+            <tr><th scope="row">Brings your played episodes from another app</th><td class="us">Yes, from Overcast</td><td>Not listed</td><td>Not listed</td><td>Shows only</td></tr>
+            <tr><th scope="row">Support links for the shows you like</th><td class="us">Yes, from the feed or found in show notes</td><td>Not listed</td><td>Payment links the show marks</td><td>Yes, from the feed</td></tr>
           </tbody>
         </table>
       </div>
